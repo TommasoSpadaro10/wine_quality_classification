@@ -4,5 +4,7 @@ runs/
 experiments/
 plots/
 *.pth
+!pretrained/
+!pretrained/*.pth
 data/winequality-red-*.csv
 !data/winequality-red.csv

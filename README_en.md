@@ -36,7 +36,13 @@ cd wine_quality_classification
 pip install --extra-index-url "https://download.pytorch.org/whl/cu126" -r requirements.txt
 ```
 
-### 2. Run the statistical validation suite (10 independent runs)
+### 2. Run instant inference with the pretrained model (87.91% Test Accuracy)
+```bash
+python infer.py
+```
+The record NCL ensemble checkpoints (`pretrained/best_model_net1.pth` and `pretrained/best_model_net2.pth`) are included in the repository.
+
+### 3. Run the statistical validation suite (10 independent runs)
 ```bash
 python run_experiments.py
 ```
